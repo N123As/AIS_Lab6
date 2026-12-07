@@ -1,0 +1,11 @@
+# кеш документів, ембединги/індекси і ваги моделей у репо не кладемо
+ztu_pdfs/
+.rag_cache/
+*.npy
+*.npz
+*.faiss
+*.gguf
+*.safetensors
+__pycache__/
+.ipynb_checkpoints/
+.venv/
